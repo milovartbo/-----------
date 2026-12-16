@@ -1,0 +1,11 @@
+
+.gallery {
+    height: 600px;
+}
+
+@media(max-width:992px) {
+    .gallery {
+        height: auto;
+        overflow: visible;
+    }
+}
